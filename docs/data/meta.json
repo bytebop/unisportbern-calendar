@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-01T21:16:17.018292Z",
-  "rows_parsed": 851,
-  "events_generated": 3731,
+  "updated_at": "2026-12-03T02:28:08.956966Z",
+  "rows_parsed": 847,
+  "events_generated": 3768,
   "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
   "phase_lookahead_days": 28
 }
